@@ -42,25 +42,50 @@
 
 ## ⚡ About Me
 
-```ts
-const kelvin = {
-  pronouns: "He / Him",
-  education: "Politeknik Negeri Lampung (POLINELA)",
-  focus: ["Full-Stack Web Development", "Interactive UI/UX", "Containerized Deployment"],
-  techStack: {
-    frontend: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    backend: ["NestJS", "Node.js", "Prisma ORM", "REST & Realtime API"],
-    database: ["PostgreSQL", "MySQL"],
-    devops: ["Docker", "Ubuntu Server", "Git & GitHub Actions", "Vercel"],
-  },
-  currentGoal: "Crafting fast, clean, and reliable web applications that solve real problems 🚀",
-};
+<img align="right" width="330" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding Animation" />
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Building_Cool_Stuff-10B981?style=flat-square&logo=sparkles&logoColor=white" alt="Status" />
+  <img src="https://img.shields.io/badge/Campus-Polinela-0284C7?style=flat-square&logo=google-scholar&logoColor=white" alt="Campus" />
+  <img src="https://img.shields.io/badge/Base-Indonesia_%F0%9F%87%AE%F0%9F%87%A9-EF4444?style=flat-square" alt="Location" />
+</p>
+
+Hey! I'm **Kelvin** — a passionate **Full-Stack Web Developer** studying at **Politeknik Negeri Lampung (POLINELA)** who loves turning complex workflows into **clean, fast, and interactive digital products**.
+
+- 🚀 **What I Build:** Full-stack web platforms, real-time dashboards, geolocation maps, & smart TV displays.
+- 🧠 **Currently Mastering:** **Next.js 16 App Router**, **NestJS Micro-Architecture**, **Prisma ORM**, & **Docker Linux Servers**.
+- 💡 **Engineering Philosophy:** *Pixel-precise UI on the outside, rock-solid & secure architecture on the inside.*
+- 📬 **Reach Me At:** **[masterkelvin58@gmail.com](mailto:masterkelvin58@gmail.com)**
+
+<br clear="right" />
+
+```tsx
+// ╭──────────────────────────────────────────────────────────────────────────╮
+// │  ⚡ KELVIN :: FULL-STACK ENGINEER PROFILE                                │
+// ╰──────────────────────────────────────────────────────────────────────────╯
+@Developer({ username: "KelvinAK18", status: "ACTIVE_BUILDER" })
+export class Kelvin extends SoftwareEngineer {
+  readonly campus   = "Politeknik Negeri Lampung (POLINELA)";
+  readonly role     = "Full-Stack Web & DevOps Enthusiast";
+
+  public arsenal() {
+    return {
+      frontend : ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS"],
+      backend  : ["NestJS", "Node.js", "Prisma ORM", "REST & SSE Realtime"],
+      database : ["PostgreSQL 16", "MySQL"],
+      devops   : ["Docker Compose", "Ubuntu Server", "GitHub Actions", "Vercel"],
+    };
+  }
+
+  public mission(): string {
+    return "Ship fast, write clean code, and build systems that matter. 🚀";
+  }
+}
 ```
 
-- 🔭 Fokus membangun **aplikasi web full-stack modern** dengan antarmuka bersih, responsif, dan real-time.
-- 🌱 Sedang mendalami **Next.js App Router, arsitektur NestJS, MapLibre Geolocation, & Docker Server Orchestration**.
-- 🤝 Terbuka untuk kolaborasi proyek web, sistem informasi, maupun eksplorasi teknologi baru.
-- 📫 Hubungi saya melalui email di **[masterkelvin58@gmail.com](mailto:masterkelvin58@gmail.com)**.
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=KelvinAK18&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
+</div>
 
 ---
 
