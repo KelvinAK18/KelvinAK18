@@ -8,8 +8,6 @@
 
 <div align="center">
 
-<!-- Animated Wave / Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003D58,50:0284C7,100:14B8A6&height=210&section=header&text=Kelvin%20AK&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20UI%2FUX%20%26%20DevOps%20Enthusiast&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="KelvinAK18 Banner" />
 
 <!-- Animated Typing Text -->
 <a href="https://github.com/KelvinAK18">
@@ -45,13 +43,11 @@
 ```ts
 /**
  * @author   Kelvin AK (@KelvinAK18)
- * @campus   Politeknik Negeri Lampung (POLINELA)
- * @contact  masterkelvin58@gmail.com
- * @status   🟢 Building & Shipping Production-Ready Web Apps
+ * @campus   Politeknik Negeri Lampung 
+ * @status   Building & Shipping Production-Ready Web Apps
  */
 
 const kelvin = {
-  pronouns: "He / Him",
   education: "Politeknik Negeri Lampung (POLINELA)",
   role: "Full-Stack Web Developer & DevOps Enthusiast",
   focus: [
@@ -99,28 +95,6 @@ export default kelvin;
 
 </div>
 
----
-
-## 🚀 Highlighted Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 PRIMA — Public Relation Management</h3>
-      <p>Platform terpadu manajemen operasional, peliputan bergeolokasi GPS, perencanaan konten media sosial, inventaris alat, serta <strong>Smart TV Monitoring Display</strong> otomatis.</p>
-      <p>
-        <code>Next.js 16</code> <code>TypeScript</code> <code>NestJS</code> <code>Prisma</code> <code>PostgreSQL</code> <code>MapLibre</code> <code>Docker</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🐳 Local Cloud & Multi-Service Hosting</h3>
-      <p>Implementasi infrastruktur server lokal berbasis <strong>Ubuntu Server & Docker Compose</strong> untuk menjalankan layanan web, REST API, dan database secara terisolasi di jaringan LAN.</p>
-      <p>
-        <code>Docker Compose</code> <code>Ubuntu Server</code> <code>UFW</code> <code>SSH</code> <code>PostgreSQL</code> <code>Nginx / Reverse Proxy</code>
-      </p>
-    </td>
-  </tr>
-</table>
 
 ---
 
