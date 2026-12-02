@@ -45,12 +45,14 @@
 ```ts
 /**
  * @author   Kelvin AK (@KelvinAK18)
- * @campus   Politeknik Negeri Lampung 
- * @status   Building & Shipping Production-Ready Web Apps
+ * @campus   Politeknik Negeri Lampung (POLINELA)
+ * @contact  masterkelvin58@gmail.com
+ * @status   🟢 Building & Shipping Production-Ready Web Apps
  */
 
 const kelvin = {
-  education: "Politeknik Negeri Lampung",
+  pronouns: "He / Him",
+  education: "Politeknik Negeri Lampung (POLINELA)",
   role: "Full-Stack Web Developer & DevOps Enthusiast",
   focus: [
     "Full-Stack Web Development",
@@ -125,8 +127,8 @@ export default kelvin;
 ## 📊 GitHub Analytics & Streak
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=KelvinAK18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=14B8A6&text_color=CBD5E1&count_private=true" alt="KelvinAK18 GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KelvinAK18&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=KelvinAK18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=14B8A6&text_color=CBD5E1&count_private=true" alt="KelvinAK18 GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KelvinAK18&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -134,7 +136,7 @@ export default kelvin;
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KelvinAK18&bg_color=0D1117&color=38BDF8&line=14B8A6&point=FFFFFF&area=true&hide_border=true" width="98%" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KelvinAK18&theme=tokyonight" width="98%" alt="Profile Summary & Activity Graph" />
 </div>
 
 ---
