@@ -1,9 +1,9 @@
 <!-- ===================================================================== -->
 <!-- CARA PASANG DI PROFIL GITHUB ANDA (KelvinAK18/KelvinAK18):            -->
-<!-- 1. Di repo KelvinAK18/KelvinAK18, klik "Add file" -> "Create new file"-->
-<!-- 2. Beri nama file: about-kelvin.svg -> paste isi file about-kelvin.svg-->
-<!--    lalu klik "Commit changes".                                        -->
-<!-- 3. Buka README.md -> paste seluruh kode di bawah -> "Commit changes"! -->
+<!-- 1. Buka GitHub -> klik tombol "+" -> New repository                   -->
+<!-- 2. Isi Repository name persis dengan username Anda: KelvinAK18        -->
+<!-- 3. Pilih Public, centang "Add a README file" -> Create repository     -->
+<!-- 4. Edit README.md di repo tersebut, lalu paste seluruh kode di bawah! -->
 <!-- ===================================================================== -->
 
 <div align="center">
@@ -42,9 +42,39 @@
 
 ## ⚡ About Me
 
-<div align="center">
-  <img src="./about-kelvin.svg" width="100%" alt="Kelvin AK — Developer Terminal HUD" />
-</div>
+```ts
+/**
+ * @author   Kelvin AK (@KelvinAK18)
+ * @campus   Politeknik Negeri Lampung (POLINELA)
+ * @contact  masterkelvin58@gmail.com
+ * @status   🟢 Building & Shipping Production-Ready Web Apps
+ */
+
+const kelvin = {
+  pronouns: "He / Him",
+  education: "Politeknik Negeri Lampung (POLINELA)",
+  role: "Full-Stack Web Developer & DevOps Enthusiast",
+  focus: [
+    "Full-Stack Web Development",
+    "Interactive UI/UX",
+    "Containerized Deployment",
+  ],
+  techStack: {
+    frontend: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    backend:  ["NestJS", "Node.js", "Prisma ORM", "REST & Realtime API"],
+    database: ["PostgreSQL", "MySQL"],
+    devops:   ["Docker", "Ubuntu Server", "Git & GitHub Actions", "Vercel"],
+  },
+  principles: {
+    ui:    "Fast, responsive, pixel-clean",
+    api:   "Type-safe, modular, observable",
+    infra: "Reproducible containers, zero surprises",
+  },
+  currentGoal: "Crafting fast, clean, and reliable web applications that solve real problems 🚀",
+} as const;
+
+export default kelvin;
+```
 
 ---
 
