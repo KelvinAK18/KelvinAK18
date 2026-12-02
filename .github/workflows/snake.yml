@@ -1,16 +1,9 @@
-Github Snake Workflow
-# Simpan file ini di repositori KelvinAK18/KelvinAK18 pada path:
-# .github/workflows/snake.yml
-
 name: Generate Contribution Snake
 
 on:
-  # Jalan otomatis setiap 12 jam
   schedule:
     - cron: "0 */12 * * *"
-  # Bisa dijalankan manual kapan saja lewat tab Actions -> Run workflow
   workflow_dispatch:
-  # Jalan otomatis saat Anda push ke main
   push:
     branches:
       - main
