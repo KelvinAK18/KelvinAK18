@@ -1,9 +1,9 @@
 <!-- ===================================================================== -->
-<!-- CARA PASANG DI PROFIL GITHUB ANDA:                                    -->
-<!-- 1. Buka GitHub -> klik tombol "+" -> New repository                   -->
-<!-- 2. Isi Repository name persis dengan username Anda: KelvinAK18        -->
-<!-- 3. Pilih Public, centang "Add a README file" -> Create repository     -->
-<!-- 4. Edit README.md di repo tersebut, lalu paste seluruh kode di bawah! -->
+<!-- CARA PASANG DI PROFIL GITHUB ANDA (KelvinAK18/KelvinAK18):            -->
+<!-- 1. Di repo KelvinAK18/KelvinAK18, klik "Add file" -> "Create new file"-->
+<!-- 2. Beri nama file: about-kelvin.svg -> paste isi file about-kelvin.svg-->
+<!--    lalu klik "Commit changes".                                        -->
+<!-- 3. Buka README.md -> paste seluruh kode di bawah -> "Commit changes"! -->
 <!-- ===================================================================== -->
 
 <div align="center">
@@ -42,49 +42,8 @@
 
 ## ⚡ About Me
 
-<img align="right" width="330" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding Animation" />
-
-<p>
-  <img src="https://img.shields.io/badge/Status-Building_Cool_Stuff-10B981?style=flat-square&logo=sparkles&logoColor=white" alt="Status" />
-  <img src="https://img.shields.io/badge/Campus-Polinela-0284C7?style=flat-square&logo=google-scholar&logoColor=white" alt="Campus" />
-  <img src="https://img.shields.io/badge/Base-Indonesia_%F0%9F%87%AE%F0%9F%87%A9-EF4444?style=flat-square" alt="Location" />
-</p>
-
-Hey! I'm **Kelvin** — a passionate **Full-Stack Web Developer** studying at **Politeknik Negeri Lampung (POLINELA)** who loves turning complex workflows into **clean, fast, and interactive digital products**.
-
-- 🚀 **What I Build:** Full-stack web platforms, real-time dashboards, geolocation maps, & smart TV displays.
-- 🧠 **Currently Mastering:** **Next.js 16 App Router**, **NestJS Micro-Architecture**, **Prisma ORM**, & **Docker Linux Servers**.
-- 💡 **Engineering Philosophy:** *Pixel-precise UI on the outside, rock-solid & secure architecture on the inside.*
-- 📬 **Reach Me At:** **[masterkelvin58@gmail.com](mailto:masterkelvin58@gmail.com)**
-
-<br clear="right" />
-
-```tsx
-// ╭──────────────────────────────────────────────────────────────────────────╮
-// │  ⚡ KELVIN :: FULL-STACK ENGINEER PROFILE                                │
-// ╰──────────────────────────────────────────────────────────────────────────╯
-@Developer({ username: "KelvinAK18", status: "ACTIVE_BUILDER" })
-export class Kelvin extends SoftwareEngineer {
-  readonly campus   = "Politeknik Negeri Lampung (POLINELA)";
-  readonly role     = "Full-Stack Web & DevOps Enthusiast";
-
-  public arsenal() {
-    return {
-      frontend : ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS"],
-      backend  : ["NestJS", "Node.js", "Prisma ORM", "REST & SSE Realtime"],
-      database : ["PostgreSQL 16", "MySQL"],
-      devops   : ["Docker Compose", "Ubuntu Server", "GitHub Actions", "Vercel"],
-    };
-  }
-
-  public mission(): string {
-    return "Ship fast, write clean code, and build systems that matter. 🚀";
-  }
-}
-```
-
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KelvinAK18&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
+  <img src="./about-kelvin.svg" width="100%" alt="Kelvin AK — Developer Terminal HUD" />
 </div>
 
 ---
