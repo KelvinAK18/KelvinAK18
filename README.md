@@ -2,7 +2,7 @@
 
 <!-- Header Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kelvin+Akbar+Kurnia+(KaelZiegler);Software+Engineering+Technology+Student;Full-Stack+Developer+%26+Cybersecurity+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Kelvin+Akbar+Kurnia+;Software+Engineering+Technology+Student;Full-Stack+Developer+%26+Cybersecurity+Enthusiast" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -11,14 +11,8 @@
 
 <!-- Social & Contact Badges -->
 <p align="center">
-  <a href="https://github.com/USERNAME_ANDA">
+  <a href="https://github.com/KelvinAK18">
     <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/USERNAME_ANDA">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=61AFEF" alt="LinkedIn" />
-  </a>
-  <a href="mailto:emailanda@domain.com">
-    <img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=E06C75" alt="Email" />
   </a>
 </p>
 
