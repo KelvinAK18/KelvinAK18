@@ -45,14 +45,12 @@
 ```ts
 /**
  * @author   Kelvin AK (@KelvinAK18)
- * @campus   Politeknik Negeri Lampung (POLINELA)
- * @contact  masterkelvin58@gmail.com
- * @status   🟢 Building & Shipping Production-Ready Web Apps
+ * @campus   Politeknik Negeri Lampung 
+ * @status   Building & Shipping Production-Ready Web Apps
  */
 
 const kelvin = {
-  pronouns: "He / Him",
-  education: "Politeknik Negeri Lampung (POLINELA)",
+  education: "Politeknik Negeri Lampung",
   role: "Full-Stack Web Developer & DevOps Enthusiast",
   focus: [
     "Full-Stack Web Development",
